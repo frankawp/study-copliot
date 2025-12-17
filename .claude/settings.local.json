@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec list:*)",
+      "Bash(mkdir:*)",
+      "Bash(openspec validate:*)",
+      "Bash(python -m venv:*)",
+      "mcp__web-reader__webReader",
+      "Bash(.venv/Scripts/pip.exe install:*)",
+      "Bash(\"D:/code/study_copliot/.venv/Scripts/pip.exe\" install -r \"D:/code/study_copliot/backend/requirements.txt\")",
+      "Bash(\"D:/code/study_copliot/.venv/Scripts/python.exe\" -m uvicorn app.main:app --reload --port 8000)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(curl:*)",
+      "Bash(\"D:/code/study_copliot/.venv/Scripts/python.exe\":*)",
+      "Bash(\"D:/code/study_copliot/.venv/Scripts/python.exe\" -c:*)",
+      "Bash(\"D:/code/study_copliot/.venv/Scripts/python.exe\" -c \"from firecrawl import FirecrawlApp; print(dir(FirecrawlApp(''test'')))\")",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Learning Agent - AI学习助手\n\n- FastAPI后端 + LangChain Agent架构\n- React + TypeScript + Tailwind前端\n- Firecrawl文档抓取 + 智谱GLM4 LLM集成\n- SQLite数据持久化\n- SSE流式对话支持\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n)\")"
+    ]
+  }
+}
